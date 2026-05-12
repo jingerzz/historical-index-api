@@ -1,0 +1,82 @@
+[
+  {
+    "id": "fed_reserve_history",
+    "url": "https://www.federalreservehistory.org/essays/stock-market-crash-of-1929",
+    "title": "Stock Market Crash of 1929 - Federal Reserve History",
+    "publisher": "Federal Reserve",
+    "type": "primary_analysis",
+    "author": "Gary Richardson, Alejandro Komai, Michael Gou, Daniel Park",
+    "char_count": 16688,
+    "chunk_count": 2
+  },
+  {
+    "id": "historic_newspapers_timeline",
+    "url": "https://www.historic-newspapers.com/blogs/article/1929-timeline",
+    "title": "1929 Timeline and Events",
+    "publisher": "Historic Newspapers",
+    "type": "timeline",
+    "author": "Tom Matthews",
+    "char_count": 27412,
+    "chunk_count": 3
+  },
+  {
+    "id": "loc_great_depression",
+    "url": "https://www.loc.gov/classroom-materials/united-states-history-primary-source-timeline/great-depression-and-world-war-ii-1929-1945/overview/",
+    "title": "Great Depression and WWII Overview",
+    "publisher": "Library of Congress",
+    "type": "primary_source",
+    "author": "Library of Congress",
+    "char_count": 2273,
+    "chunk_count": 1
+  },
+  {
+    "id": "wikipedia_crash",
+    "url": "https://en.wikipedia.org/wiki/Wall_Street_crash_of_1929",
+    "title": "Wall Street Crash of 1929",
+    "publisher": "Wikipedia",
+    "type": "encyclopedia",
+    "author": "Wikipedia contributors",
+    "char_count": 25383,
+    "chunk_count": 2
+  },
+  {
+    "id": "bill_of_rights_institute",
+    "url": "https://billofrightsinstitute.org/essays/the-crash-of-1929",
+    "title": "The Crash of 1929",
+    "publisher": "Bill of Rights Institute",
+    "type": "educational",
+    "author": "Paul Dickson",
+    "char_count": 14857,
+    "chunk_count": 2
+  },
+  {
+    "id": "history_channel",
+    "url": "https://www.history.com/this-day-in-history/october-29/stock-market-crashes",
+    "title": "Stock Market Crashes on Black Tuesday",
+    "publisher": "History.com",
+    "type": "historical_narrative",
+    "author": "HISTORY.com Editors",
+    "char_count": 13092,
+    "chunk_count": 2
+  },
+  {
+    "id": "lumen_learning",
+    "url": "https://courses.lumenlearning.com/ushistory2/chapter/the-stock-market-crash-of-1929/",
+    "title": "The Stock Market Crash of 1929",
+    "publisher": "Lumen Learning",
+    "type": "educational",
+    "author": "Lumen Learning",
+    "char_count": 39334,
+    "chunk_count": 5
+  },
+  {
+    "id": "house_history",
+    "url": "https://history.house.gov/Blog/2025/April/4-28-records-resilience-resolve/",
+    "title": "Records of Resilience and Resolve: Great Depression & WWII",
+    "publisher": "US House of Representatives",
+    "type": "government_primary",
+    "author": "Archives, US House",
+    "char_count": 15948,
+    "chunk_count": 2
+  }
+]

@@ -1,0 +1,68 @@
+---
+created: 2026-03-11
+last_edited: 2026-03-11
+version: "1.0"
+provenance: con_BlLTmH0UMKqW0Icv
+---
+tables:
+  indicators:
+    description: Daily Nasdaq Composite prices with technical indicators, 1971-2026
+    row_count: 13914
+    columns:
+      - name: date
+        type: DATE
+        description: Trading date
+      - name: open
+        type: DOUBLE
+        description: Opening price
+      - name: high
+        type: DOUBLE
+        description: Daily high
+      - name: low
+        type: DOUBLE
+        description: Daily low
+      - name: close
+        type: DOUBLE
+        description: Closing price
+      - name: volume
+        type: BIGINT
+        description: Trading volume
+      - name: daily_change
+        type: DOUBLE
+        description: Close minus previous close
+      - name: daily_return_pct
+        type: DOUBLE
+        description: Percentage daily return
+      - name: sma_20
+        type: DOUBLE
+        description: 20-day simple moving average
+      - name: sma_50
+        type: DOUBLE
+        description: 50-day simple moving average
+      - name: sma_200
+        type: DOUBLE
+        description: 200-day simple moving average
+      - name: rsi_14
+        type: DOUBLE
+        description: 14-day Relative Strength Index
+      - name: bb_upper
+        type: DOUBLE
+        description: Bollinger Band upper (SMA20 + 2*stddev)
+      - name: bb_lower
+        type: DOUBLE
+        description: Bollinger Band lower (SMA20 - 2*stddev)
+      - name: high_52d
+        type: DOUBLE
+        description: 52-trading-day high
+      - name: low_52d
+        type: DOUBLE
+        description: 52-trading-day low
+      - name: high_252d
+        type: DOUBLE
+        description: 252-trading-day (approx 1 year) high
+      - name: low_252d
+        type: DOUBLE
+        description: 252-trading-day low
+      - name: drawdown_from_ath_pct
+        type: DOUBLE
+        description: Percentage drawdown from all-time high

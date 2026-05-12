@@ -1,0 +1,25 @@
+# Never commit secrets
+.api_secret
+.env
+.env.*
+!.env.example
+
+# Bun / Node
+node_modules/
+*.log
+bun.lockb
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# DuckDB write-ahead lock files (the .duckdb files themselves ARE tracked)
+*.duckdb.wal
+*.duckdb-wal
+*.duckdb.tmp
+
+# OS junk
+.DS_Store
+Thumbs.db

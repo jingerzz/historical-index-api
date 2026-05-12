@@ -1,0 +1,7 @@
+{
+  "title": "Historical Index API — daily refresh",
+  "description": "Pulls the latest trading day for DJIA, S&P 500, and Nasdaq via yfinance and updates the DuckDB files in this repo. Mon-Sat at 6:00 AM America/New_York.",
+  "rrule": "DTSTART;TZID=America/New_York:20260311T060000\nRRULE:FREQ=DAILY;BYHOUR=6;BYMINUTE=0;BYDAY=MO,TU,WE,TH,FR,SA",
+  "instruction": "Refresh the historical index datasets. Run this command:\n\npython3 /path/to/historical-index-api/ingest/update_indices.py\n\nReplace `/path/to/historical-index-api` with your local checkout. After it finishes, verify each index reports either `up to date` or a `YYYY-MM-DD -> YYYY-MM-DD (+N rows)` line for today's trading day (or the most recent open day). If any line says `FAILED`, capture stderr and notify me.",
+  "active": true
+}
